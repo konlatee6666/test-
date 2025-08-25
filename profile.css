@@ -1,0 +1,46 @@
+body {
+    /* 2. กำหนดพื้นหลังเป็นสีอ่อน */
+    background-color: #dbe9ff; /* สี AliceBlue */
+    font-family: 'Sarabun', sans-serif; /* ใช้ฟอนต์ที่อ่านง่าย (ถ้ามี) */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.profile-container {
+    /* 3. จัดข้อความและองค์ประกอบให้อยู่ตรงกลาง */
+    text-align: center;
+    background-color: #afceff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.profile-picture {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* ทำให้รูปเป็นวงกลม */
+    object-fit: cover;
+    border: 5px solid #ffffff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #000c1e;
+    margin-bottom: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+a:hover {
+    text-decoration: underline;
+}

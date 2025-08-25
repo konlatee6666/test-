@@ -1,0 +1,62 @@
+body {
+    font-family: 'Kanit', sans-serif;
+    background-color: hsl(207, 77%, 86%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* 3. จัดฟอร์มให้อยู่ตรงกลางหน้า */
+.form-container {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+h1 {
+    text-align: center;
+    color: #000000;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #000000;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box; /* ทำให้ padding ไม่ขยายความกว้าง */
+}
+
+/* 3. กำหนดสีปุ่ม และ hover effect */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: #001f42; /* สีหลักของปุ่ม (สีน้ำเงิน) */
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* ทำให้การเปลี่ยนสีสมูท */
+}
+
+button:hover {
+    background-color: #001f42; /* สีปุ่มเมื่อเมาส์ไปวาง (สีน้ำเงินเข้ม) */
+}

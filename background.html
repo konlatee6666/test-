@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เปลี่ยนสีพื้นหลัง</title>
+    <style>
+        /* CSS สำหรับจัดหน้าตาให้สวยงาม */
+        body {
+            font-family: 'Kanit', sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            /* เพิ่ม transition เพื่อให้การเปลี่ยนสีดูนุ่มนวล */
+            transition: background-color 0.5s ease; 
+        }
+        .controls {
+           
+            display: inline-block;
+        }
+        h1 {
+            color: #000000;
+        }
+        button {
+            font-size: 16px;
+            padding: 10px 20px;
+            margin: 0 10px;
+            border: 2px solid;
+            border-radius: 5px;
+            cursor: pointer;
+            color: white;
+            font-weight: bold;
+            transition: transform 0.2s ease;
+        }
+        button:hover {
+            transform: scale(1.05);
+        }
+        /* กำหนดสีเฉพาะสำหรับแต่ละปุ่ม */
+        #btn-red {
+            background-color: #ff1010;
+            border-color: #ff1010;
+        }
+        #btn-green {
+            background-color: #0d3800;
+            border-color: #0d3800;
+        }
+        #btn-blue {
+            background-color: #002794;
+            border-color: #002794;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="controls">
+        <h1>เปลี่ยนสีพื้นหลัง</h1>
+
+        <button id="btn-red">แดง</button>
+        <button id="btn-green">เขียว</button>
+        <button id="btn-blue">น้ำเงิน</button>
+    </div>
+
+    <script>
+        // เลือกปุ่มแต่ละปุ่มจาก id มาเก็บไว้ในตัวแปร
+        const redButton = document.getElementById('btn-red');
+        const greenButton = document.getElementById('btn-green');
+        const blueButton = document.getElementById('btn-blue');
+
+        // เลือก body ของหน้าเว็บ
+        const body = document.body;
+
+        // สร้าง Event Listener สำหรับปุ่มสีแดง
+        // เมื่อมีการ 'click' ที่ปุ่มนี้, ให้ทำฟังก์ชันที่อยู่ข้างใน
+        redButton.addEventListener('click', function() {
+            // 2. เปลี่ยนสีพื้นหลังของ body เป็นสีแดง
+            body.style.backgroundColor = '#ff1010';
+        });
+
+        // สร้าง Event Listener สำหรับปุ่มสีเขียว
+        greenButton.addEventListener('click', function() {
+            // 2. เปลี่ยนสีพื้นหลังของ body เป็นสีเขียว
+            body.style.backgroundColor = '#0d3800';
+        });
+
+        // สร้าง Event Listener สำหรับปุ่มสีน้ำเงิน
+        blueButton.addEventListener('click', function() {
+            // 2. เปลี่ยนสีพื้นหลังของ body เป็นสีน้ำเงิน
+            body.style.backgroundColor = '#002794';
+        });
+    </script>
+
+</body>
+</html>

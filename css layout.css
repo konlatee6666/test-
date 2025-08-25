@@ -1,0 +1,50 @@
+body {
+    font-family: 'Sarabun', sans-serif;
+    background-color: #ffffff;
+    margin: 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #000000;
+}
+
+/* 2. จัดเรียงรูปอาหารให้อยู่ในแถวเดียวกัน */
+.menu-container {
+    display: flex;
+    justify-content: center; /* จัดให้อยู่กลางแนวนอน */
+    gap: 30px; /* เพิ่มระยะห่างระหว่างรูป */
+    flex-wrap: wrap; /* ทำให้รายการขึ้นบรรทัดใหม่เมื่อหน้าจอแคบ */
+}
+
+.menu-item {
+    background: #feb61e;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+.food-item:hover {
+    transform: translateY(-5px);
+  }
+.menu-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* ทำให้รูปเต็มกรอบโดยไม่เสียสัดส่วน */
+    display: block;
+    transition: transform 0.3s ease; /* เพิ่มความสมูทตอนขยาย */
+}
+
+
+/* 3. ทำให้รูปขยายเมื่อเมาส์ไปวาง */
+.menu-item:hover img {
+    transform: scale(1.1); /* ขยายรูปขึ้น 10% */
+}
+
+.menu-item h2 {
+    margin: 15px 0;
+    color: #000000;
+}

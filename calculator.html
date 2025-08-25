@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เครื่องคิดเลขบวกเลข</title>
+    <style>
+        /* CSS สำหรับจัดหน้าตาให้สวยงาม */
+        body {
+            font-family: 'Kanit', sans-serif;
+            background-color: hsl(0, 0%, 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .calculator {
+            background-color: hsl(206, 100%, 94%);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 320px;
+        }
+        h1 {
+            color: #000000;
+        }
+        input[type="number"] {
+            width: 90%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1.2em;
+            text-align: center;
+        }
+        button {
+            width: 95%;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            background-color: hsl(208, 91%, 9%);
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: hsl(205, 64%, 28%);
+        }
+        #result {
+            margin-top: 20px;
+            font-size: 1.5em;
+            font-weight: bold;
+            color: hsl(208, 91%, 9%);;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="calculator">
+        <h1>เครื่องคิดเลขบวกเลข</h1>
+
+        <input type="number" id="num1" placeholder="กรอกตัวเลขที่หนึ่ง">
+        <input type="number" id="num2" placeholder="กรอกตัวเลขที่สอง">
+
+        <button onclick="calculateSum()">คำนวณ</button>
+
+        <div id="result">ผลรวม: 0</div>
+    </div>
+
+    <script>
+        function calculateSum() {
+            // 1. ดึงค่าจากช่อง input ทั้งสอง
+            const num1Value = document.getElementById('num1').value;
+            const num2Value = document.getElementById('num2').value;
+
+            // 2. แปลงค่าที่ดึงมา (ซึ่งเป็นข้อความ) ให้เป็นตัวเลขทศนิยม (parseFloat)
+            // ใช้ || 0 เพื่อกำหนดให้เป็น 0 หากผู้ใช้ยังไม่กรอกอะไร
+            const number1 = parseFloat(num1Value) || 0;
+            const number2 = parseFloat(num2Value) || 0;
+
+            // 3. ทำการบวกเลข
+            const sum = number1 + number2;
+
+            // 4. นำผลลัพธ์ไปแสดงใน div ที่มี id="result"
+            document.getElementById('result').innerText = 'ผลรวม: ' + sum;
+        }
+    </script>
+
+</body>
+</html>
